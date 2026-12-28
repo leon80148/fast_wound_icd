@@ -1,0 +1,36 @@
+{
+  "name": "fast-wound-icd",
+  "version": "1.0.0",
+  "description": "離線 ICD-10-CM 外傷快查工具 — 互動式人體部位圖快查與 33,513 筆完整碼多維度進階搜尋（衛福部健保署 2023 年版中文版 ICD-10-CM）。",
+  "author": "leon80148",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/leon80148/fast_wound_icd.git"
+  },
+  "homepage": "https://leon80148.github.io/fast_wound_icd/",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "vue-tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest --watch"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.2",
+    "element-plus": "^2.13.0",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.7",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "@vue/test-utils": "^2.4.6",
+    "happy-dom": "^20.0.11",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "vitest": "^3.0.5",
+    "vue-tsc": "^2.2.0"
+  }
+}

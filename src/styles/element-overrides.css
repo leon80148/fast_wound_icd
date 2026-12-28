@@ -1,0 +1,10 @@
+/* Element Plus Overrides */
+
+.el-dialog {
+  border-radius: var(--opd-radius-lg);
+  background: var(--opd-panel);
+}
+
+.el-message {
+  border-radius: var(--opd-radius-md);
+}

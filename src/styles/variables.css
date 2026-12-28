@@ -1,0 +1,237 @@
+/* ==========================================================================
+   Fast Wound ICD — Design Tokens (Warm Pine & Cream Palette)
+   ========================================================================== */
+
+:root {
+  /* === Typography === */
+  --opd-font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Segoe UI", sans-serif;
+  --opd-font-family-serif: "Noto Serif TC", "Hiragino Mincho ProN", "Songti TC", "PingFang TC", serif;
+  --opd-font-family-mono: "JetBrains Mono", "SF Mono", Menlo, Consolas, monospace;
+  --opd-line-height: 1.6;
+  --opd-line-height-tight: 1.3;
+  --opd-line-height-relaxed: 1.75;
+  --opd-font-weight: 400;
+
+  /* === Paper & Ink === */
+  --opd-cream: #fff8f0;
+  --opd-paper: #fffbf7;
+  --opd-sand: #f5ede3;
+  --opd-bone: #f6efe6;
+  --opd-mist: #eef2e9;
+  --opd-hairline: #ece5d7;
+
+  --opd-ink: #2c2416;
+  --opd-charcoal: #5c5347;
+  --opd-whisper: #6c6255;
+  --opd-ghost: #b5ad9e;
+
+  /* === Light Theme Colors === */
+  --opd-muted: var(--opd-charcoal);
+  --opd-brand: #3f6b5a;
+  --opd-brand-dk: #2d5143;
+  --opd-accent: #e8a05d;
+  --opd-panel: var(--opd-paper);
+  --opd-panel-border: #e5ded2;
+  --opd-bg-page: var(--opd-cream);
+  --opd-bg-gradient:
+    radial-gradient(900px 400px at 10% 0%, rgba(63, 107, 90, 0.10), transparent 60%),
+    radial-gradient(700px 400px at 90% 80%, rgba(232, 160, 93, 0.10), transparent 60%),
+    linear-gradient(180deg, var(--opd-cream), var(--opd-bone));
+  --opd-input-bg: var(--opd-paper);
+  --opd-input-border: #e5ded2;
+
+  /* === Brand Color Scale (Pine-based) === */
+  --opd-brand-50: #e3ecdd;
+  --opd-brand-100: #c8dfc4;
+  --opd-brand-200: #a8c686;
+  --opd-brand-500: #3f6b5a;
+  --opd-brand-700: #2d5143;
+  --opd-brand-900: #1a3128;
+
+  /* === Semantic Colors === */
+  --opd-success: #7ba05b;
+  --opd-warning: #e8a05d;
+  --opd-error: #b76a56;
+  --opd-info: #7ba8c7;
+
+  /* === Shadows === */
+  --opd-shadow-xs: 0 1px 2px rgba(44, 36, 22, 0.06), 0 1px 2px rgba(44, 36, 22, 0.04);
+  --opd-shadow-sm: 0 2px 6px rgba(44, 36, 22, 0.08), 0 1px 3px rgba(44, 36, 22, 0.05);
+  --opd-shadow-md: 0 8px 20px rgba(44, 36, 22, 0.09), 0 2px 6px rgba(44, 36, 22, 0.05);
+  --opd-shadow-lg: 0 16px 36px rgba(44, 36, 22, 0.12);
+  --opd-shadow-xl: 0 24px 48px rgba(44, 36, 22, 0.18);
+  --opd-shadow: var(--opd-shadow-md);
+  --opd-shadow-hover: 0 10px 24px rgba(63, 107, 90, 0.25);
+
+  /* === Spacing === */
+  --opd-spacing-xs: 4px;
+  --opd-spacing-sm: 8px;
+  --opd-spacing-md: 12px;
+  --opd-spacing-lg: 16px;
+  --opd-spacing-xl: 24px;
+  --opd-spacing-2xl: 32px;
+
+  /* === Border Radius === */
+  --opd-radius-xs: 6px;
+  --opd-radius-sm: 8px;
+  --opd-radius-md: 12px;
+  --opd-radius-lg: 16px;
+  --opd-radius-xl: 20px;
+  --opd-radius-pill: 999px;
+
+  /* === Font Sizes === */
+  --font-size-xs: 11px;
+  --font-size-sm: 13px;
+  --font-size-base: 14px;
+  --font-size-md: 15px;
+  --font-size-lg: 16px;
+  --font-size-xl: 18px;
+  --font-size-2xl: 22px;
+  --font-size-3xl: 28px;
+
+  /* === Semantic Aliases === */
+  --opd-text-primary: var(--opd-ink);
+  --opd-text-secondary: var(--opd-charcoal);
+  --opd-text-tertiary: #7a7062;
+  --opd-text-muted: var(--opd-whisper);
+  --opd-primary: var(--opd-brand);
+  --opd-border: var(--opd-panel-border);
+  --opd-border-strong: #cfc5b5;
+  --opd-bg-panel: var(--opd-panel);
+  --opd-bg-elevated: var(--opd-sand);
+  --opd-bg-subtle: var(--opd-bone);
+  --opd-bg-secondary: var(--opd-sand);
+
+  /* === High-contrast Clinical Status Tokens === */
+  --opd-status-ok-ink: #3d6326;
+  --opd-status-ok-bg: #eef5e8;
+  --opd-status-ok-border: #7ba05b;
+  --opd-status-warn-ink: #7a4c12;
+  --opd-status-warn-bg: #fbf1e3;
+  --opd-status-warn-border: #e8a05d;
+  --opd-status-danger-ink: #8f3b2a;
+  --opd-status-danger-bg: #f9ece8;
+  --opd-status-danger-border: #b76a56;
+  --opd-status-info-ink: #3a5f7a;
+  --opd-status-info-bg: #edf4f9;
+  --opd-status-info-border: #7ba8c7;
+
+  /* === Header / Active Accent Tokens === */
+  --opd-header-bg: #2d5143;
+  --opd-header-fg: #f3efe6;
+  --opd-header-fg-quiet: #c5d3c9;
+  --opd-header-hover: rgba(255, 251, 247, 0.12);
+  --opd-header-tab-fg: #2d5143;
+
+  /* === Focus Ring === */
+  --opd-ring-focus: 0 0 0 3px rgba(63, 107, 90, 0.25);
+
+  /* === Element Plus Overrides === */
+  --el-color-primary: #3f6b5a;
+  --el-color-primary-light-3: #5d8a72;
+  --el-color-primary-light-5: #7ba590;
+  --el-color-primary-light-7: #a8c6b8;
+  --el-color-primary-light-8: #c2d9ce;
+  --el-color-primary-light-9: #e3ecdd;
+  --el-color-primary-dark-2: #2d5143;
+  --el-color-warning: #e8a05d;
+  --el-color-success: #7ba05b;
+  --el-color-danger: #b76a56;
+  --el-color-info: #7ba8c7;
+
+  --el-bg-color: var(--opd-paper);
+  --el-bg-color-page: var(--opd-cream);
+  --el-text-color-primary: var(--opd-ink);
+  --el-text-color-placeholder: var(--opd-whisper);
+  --el-text-color-regular: var(--opd-charcoal);
+  --el-text-color-secondary: var(--opd-whisper);
+  --el-border-color: #e5ded2;
+  --el-border-color-light: #ece5d7;
+  --el-fill-color: var(--opd-sand);
+  --el-fill-color-light: var(--opd-bone);
+  --el-fill-color-blank: var(--opd-paper);
+}
+
+/* === Dark Theme === */
+html.dark {
+  --opd-sand: #2a241b;
+  --opd-bone: #242018;
+
+  --opd-header-bg: #22352c;
+  --opd-header-fg: #e8e2d8;
+  --opd-header-fg-quiet: #b3c2b8;
+  --opd-header-hover: rgba(232, 226, 216, 0.1);
+  --opd-header-tab-fg: #8ec8b4;
+
+  --opd-ink: #e8e2d8;
+  --opd-charcoal: #b5a898;
+  --opd-whisper: #b0a493;
+  --opd-text-tertiary: #9a8f80;
+  --opd-brand: #5d9e85;
+  --opd-brand-dk: #4a7e6a;
+  --opd-accent: #e8a05d;
+  --opd-panel: #1e1a15;
+  --opd-panel-border: #3a3228;
+  --opd-border-strong: #52483b;
+  --opd-bg-page: #181410;
+  --opd-bg-gradient: radial-gradient(circle at 12% 8%, #1a2820 0%, #1a1a15 45%, #161410 100%);
+  --opd-bg-subtle: #242018;
+  --opd-bg-secondary: #2a241b;
+  --opd-input-bg: #242018;
+  --opd-input-border: #3a3228;
+  --opd-muted: var(--opd-charcoal);
+
+  --opd-status-ok-ink: #b5d49a;
+  --opd-status-ok-bg: rgba(123, 160, 91, 0.16);
+  --opd-status-ok-border: #7ba05b;
+  --opd-status-warn-ink: #f2c089;
+  --opd-status-warn-bg: rgba(232, 160, 93, 0.16);
+  --opd-status-warn-border: #e8a05d;
+  --opd-status-danger-ink: #f0a996;
+  --opd-status-danger-bg: rgba(183, 106, 86, 0.18);
+  --opd-status-danger-border: #b76a56;
+  --opd-status-info-ink: #a9cbe4;
+  --opd-status-info-bg: rgba(123, 168, 199, 0.16);
+  --opd-status-info-border: #7ba8c7;
+
+  --opd-brand-50: #1a2820;
+  --opd-brand-100: #1e3328;
+  --opd-brand-200: #254a38;
+  --opd-brand-500: #5d9e85;
+  --opd-brand-700: #7bbfa0;
+  --opd-brand-900: #a8d8c0;
+
+  --opd-shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.18);
+  --opd-shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.24);
+  --opd-shadow-md: 0 8px 20px rgba(0, 0, 0, 0.28);
+  --opd-shadow-lg: 0 16px 36px rgba(0, 0, 0, 0.32);
+  --opd-shadow-xl: 0 24px 48px rgba(0, 0, 0, 0.38);
+  --opd-shadow-hover: 0 10px 24px rgba(93, 158, 133, 0.18);
+
+  --el-color-primary: #5d9e85;
+  --el-color-primary-light-3: #7ab8a0;
+  --el-color-primary-light-5: #8ec8b4;
+  --el-color-primary-light-7: #b0d8c8;
+  --el-color-primary-light-8: #c8e8dc;
+  --el-color-primary-light-9: #dff3eb;
+  --el-color-primary-dark-2: #4a7e6a;
+  --el-color-warning: #e8a05d;
+  --el-color-success: #7ba05b;
+  --el-color-danger: #b76a56;
+  --el-color-info: #7ba8c7;
+
+  --el-bg-color: #1e1a15;
+  --el-bg-color-overlay: #242018;
+  --el-bg-color-page: #181410;
+  --el-text-color-primary: #e8e2d8;
+  --el-text-color-placeholder: var(--opd-whisper);
+  --el-text-color-regular: #c8bfb0;
+  --el-text-color-secondary: var(--opd-whisper);
+  --el-border-color: #3a3228;
+  --el-border-color-light: #443c30;
+  --el-border-color-lighter: #4e4538;
+  --el-fill-color: #242018;
+  --el-fill-color-light: #2a261e;
+  --el-fill-color-lighter: #302c22;
+  --el-fill-color-blank: #1e1a15;
+}
